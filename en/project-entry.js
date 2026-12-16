@@ -81,7 +81,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     document.querySelector('[data-project-copy]')?.addEventListener('click', async () => {
       const status = document.querySelector('.project-copy-status');
-      try {await navigator.clipboard.writeText('13416549819@163.com');status.textContent = 'Email copied';}
+      try {await navigator.clipboard.writeText('13416359819@163.com');status.textContent = 'Email copied';}
       catch {status.textContent = 'Could not copy. Please copy the email above';}
     });
     document.addEventListener('keydown', event => {

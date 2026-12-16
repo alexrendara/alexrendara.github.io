@@ -270,7 +270,7 @@ viewport.addEventListener('keydown',e=>{if(e.target!==viewport)return;const move
 // Reveal keyboard-focused board links without interfering with pointer navigation.
 board.addEventListener('focusin',e=>{if(!e.target.matches(':focus-visible'))return;const r=e.target.getBoundingClientRect();if(r.left<15||r.top<15||r.right>viewport.clientWidth-15||r.bottom>viewport.clientHeight-90){moveCamera({...state,x:state.x+viewport.clientWidth/2-(r.left+r.width/2),y:state.y+(viewport.clientHeight-80)/2-(r.top+r.height/2)});}});
 new ResizeObserver(()=>{if(!initialized){frame();initialized=true;}else frame(true);}).observe(viewport);
-document.querySelector('#copy-email').onclick=async()=>{const status=document.querySelector('#copy-status');try{await navigator.clipboard.writeText('13416549819@163.com');status.textContent='Email copied';}catch{status.textContent='Please copy the email address above';}};
+document.querySelector('#copy-email').onclick=async()=>{const status=document.querySelector('#copy-status');try{await navigator.clipboard.writeText('13416359819@163.com');status.textContent='Email copied';}catch{status.textContent='Please copy the email address above';}};
 document.addEventListener('portfolio:depart',()=>{
  stopCamera();
  try{sessionStorage.setItem('portfolio-board-camera',JSON.stringify({state,mode,years:[...expandedYears.keys()]}));}catch{}
