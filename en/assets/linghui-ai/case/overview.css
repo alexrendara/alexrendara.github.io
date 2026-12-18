@@ -1,0 +1,210 @@
+.linghui-page .opening{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:50px 0 72px}
+.linghui-page .opening h1{font-size:clamp(44px,4.9vw,78px);line-height:1.01;letter-spacing:-.04em;margin:24px 0}
+.opening .lead{font-size:16px;line-height:1.7;max-width:46ch;margin-bottom:24px}
+.opening .samples{display:flex;justify-content:center;gap:7%;padding:6% 0 5%;background:#e8e1f0 url(../../../assets/folder-stock.svg) center/cover;background-blend-mode:soft-light;border-radius:6px}
+.samples figure{width:33%;margin:0}
+.samples img{width:100%;height:auto;border-radius:9% / 4%;box-shadow:1px 6px 15px #25123d25}
+.samples figcaption{margin-top:14px;font-size:12px;text-align:center;color:#493c58}
+.linghui-page #context{padding:72px 0 0}
+.linghui-page #context>.intro{max-width:880px;margin-bottom:36px}
+#context>.intro .eyebrow,#creation .eyebrow{margin:0 0 12px;font-size:12px}
+.linghui-page #context .problem-study{display:grid;grid-template-columns:32% 1fr;gap:7%;align-items:center;margin:0 0 34px}
+.linghui-page #context .problem-study .phone{width:min(100%,202px);padding:0;margin:auto}
+.linghui-page #context .decisions li{padding:16px 0}
+.linghui-page #context details{border-top:1px solid #b9b0bf;padding:16px 0}
+#context details summary{cursor:pointer;font-weight:500}
+#context details>p{max-width:75ch;margin-top:18px}
+.linghui-page #context #home{padding:32px 0;margin-top:20px}
+.linghui-page #creation{padding-top:52px}
+@media(max-width:760px){
+ .linghui-page .opening{grid-template-columns:1fr;gap:28px;padding:24px 0 55px}
+ .linghui-page .opening h1{font-size:clamp(39px,10vw,55px);margin:14px 0}
+ .opening .lead{font-size:14px;margin-bottom:16px}
+ .samples figure{width:37%}
+ .samples figcaption{font-size:11px}
+ .linghui-page #context .problem-study{grid-template-columns:1fr;gap:18px}
+ .linghui-page #context{padding-top:46px}
+}
+
+/* A design walkthrough, separate from the later hands-on prototype. */
+.linghui-page #creation{margin-top:54px;padding:58px 0;background:#202122;color:#faf8f1;--lime:#c2fb45}
+#creation .path-layout{display:grid;grid-template-columns:1.08fr 1fr;gap:14px 6%;align-items:center}
+#creation h2{color:inherit;line-height:1.08;font-size:clamp(38px,4vw,66px);max-width:15ch;text-wrap:balance}
+#creation .eyebrow{color:var(--lime)}
+#creation button{color:inherit;background:none;border:0;font:inherit;cursor:pointer}
+#creation button:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+#creation .path-picker{display:inline-flex;background:#141516;border:1px solid #494a47;border-radius:32px;padding:4px;margin:25px 0}
+#creation .path-picker button{font-size:14px;padding:9px 17px;border-radius:30px;line-height:1.55}
+#creation .path-picker [aria-pressed=true]{background:var(--lime);color:#192011}
+#creation .path-list{counter-reset:screen}
+#creation .path-list button{width:100%;display:flex;align-items:center;gap:18px;text-align:left;padding:14px 0;border-top:1px solid #494b49;color:#bcbebc;font-size:16px;line-height:1.45}
+#creation .path-list button:before{counter-increment:screen;content:counter(screen,decimal-leading-zero);font:13px monospace}
+#creation .path-list [aria-pressed=true],#creation .path-list button:hover{color:var(--lime)}
+#creation .path-list [aria-pressed=true]:after{content:'→';margin-left:auto}
+#creation .path-caption{border-top:1px solid #494b49;padding-top:20px;min-height:9em}
+#creation .path-caption h3{display:none}
+#creation .path-caption p{font-size:15px;line-height:1.75;color:#e0e0dc;margin:0}
+#creation .path-stage{margin:0;display:grid;justify-items:center;background:radial-gradient(ellipse at center,#515548 0%,#31332f 55%,#2a2b29 90%);border-radius:14px;padding:32px 0 12px}
+#creation .path-stage .image-button{display:block;cursor:zoom-in;padding:0;width:min(76%,clamp(210px,28vh,304px));border-radius:11% / 5%;overflow:hidden;box-shadow:0 0 0 4px #111,0 0 0 5px #70716d,0 15px 32px #0006}
+#creation .path-stage img{display:block;width:100%;height:auto}
+#creation figcaption{display:flex;gap:16px;align-items:center;margin:18px 0 0;color:#f4f5ee;font-size:13px}
+#creation figcaption button{width:44px;height:44px;font:22px Arial}
+#creation figcaption button:disabled{opacity:.32;cursor:default}
+#creation .path-note{grid-column:2;text-align:center;font-size:12px;color:#c1c1bd;margin:0}
+@media(max-width:760px){
+ .linghui-page #creation{padding:36px 0;margin-top:24px}
+ #creation .path-layout{grid-template-columns:1fr;gap:12px}
+ #creation .path-list{display:none}
+ #creation .path-picker{display:flex;margin:19px 0 16px}
+ #creation .path-picker button{flex:1;font-size:12px;padding:10px 2px}
+ #creation .path-caption{min-height:0;padding-top:12px}
+ #creation .path-caption h3{display:block;font:500 16px/1.4 Poppins,sans-serif;color:var(--lime);margin:0 0 6px}
+ #creation .path-caption p{font-size:13px;line-height:1.6}
+ #creation .path-stage{padding:18px 0 0}
+ #creation .path-stage .image-button{width:clamp(154px,22vh,222px)}
+ #creation figcaption{margin:8px 0 0}
+ #creation .path-note{grid-column:1}
+}
+@media(max-width:760px){
+ #creation .path-copy>.eyebrow{display:none}
+ #creation h2{font-size:31px;max-width:none}
+ #creation .path-caption{min-height:145px}
+ #creation .path-stage .image-button{width:clamp(132px,18svh,206px)}
+ #creation .path-picker{margin:12px 0}
+ #creation .path-layout{gap:6px}
+ .linghui-page #creation{padding:22px 0}
+}
+
+/* Compare the same three assets across creation scenarios. */
+.linghui-page #reuse{padding:76px 0;scroll-margin-top:76px}
+#reuse h2{margin:10px 0 16px;line-height:1.1;letter-spacing:-.035em}
+#reuse .reuse-intro{max-width:76ch;line-height:1.7}
+.versions{display:flex;gap:28px;border-bottom:1px solid #cbc5ce;margin-top:26px}
+#reuse .versions button{font:500 15px/1.4 Poppins,sans-serif;border:none;border-bottom:3px solid transparent;background:none;color:#635d68;padding:14px 0;cursor:pointer}
+#reuse .versions [aria-pressed=true]{border-color:#704999;color:#623f86}
+#reuse .versions button:focus-visible{outline:2px solid #704999;outline-offset:3px}
+#reuse .scenario{margin:22px 0;color:#413949;font-size:15px}
+.materials{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6%}
+.materials li{position:relative;min-width:0}
+.materials li+li:before{content:'→';position:absolute;left:-10%;top:64px;transform:translate(-50%,-50%);font:26px Arial;color:#7b678b}
+.materials li:nth-child(2):before{content:'+'}
+.materials .sample{height:128px;display:grid;place-items:center;background:#ebe6f1;border-radius:7px;position:relative;overflow:hidden}
+.materials .saved .sample{background:#dceae1}
+#reuse .materials small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#725689;margin:14px 0 4px}
+#reuse .saved small{color:#306851}
+#reuse .materials h3{font-size:21px;line-height:1.25;margin:0}
+#reuse .materials p,#reuse .reuse-decision p{font-size:14px;line-height:1.65;margin:7px 0 0}
+#reuse{--avatar:url(assets/avatar-custom-3-1.png);--crop:218% auto;--center:50% 31.5%}
+#reuse[data-scenario=remix]{--avatar:url(assets/avatar-custom-2-1.png);--crop:280% auto;--center:10% 26%}
+.portrait span,.render span{width:90px;height:90px;background:var(--avatar) var(--center)/var(--crop) no-repeat;border:3px solid white;box-shadow:0 3px 8px #34244030;border-radius:50%}
+.render span{border-radius:8px;border:5px solid #26252b;box-shadow:0 0 0 1px #57535f,0 4px 10px #34244035;position:relative}
+.render span:after{content:'';position:absolute;bottom:2px;left:6px;right:6px;height:3px;background:linear-gradient(90deg,#c2fb45 40%,#fff 40%)}
+.sound span{width:64%;height:56%;background:repeating-linear-gradient(90deg,#665078 0 3px,transparent 3px 6px);clip-path:polygon(0 45%,6% 40%,10% 22%,15% 43%,23% 5%,30% 36%,35% 27%,40% 45%,48% 10%,58% 44%,68% 20%,73% 38%,82% 6%,91% 41%,100% 45%,100% 55%,91% 59%,82% 94%,73% 62%,68% 80%,58% 56%,48% 90%,40% 55%,35% 73%,30% 64%,23% 95%,15% 57%,10% 78%,6% 60%,0 55%)}
+[data-scenario=script] .sound span{scale:-1 .82}
+#reuse .reuse-decision{margin-top:36px;padding:24px 0 0;border-top:1px solid #cbc5ce;display:grid;grid-template-columns:1fr 2.2fr;gap:6%}
+#reuse .reuse-decision p{margin:0}
+@media(max-width:760px){
+ .linghui-page #reuse{padding:40px 0}
+ #reuse .versions{gap:0;justify-content:space-between}
+ #reuse .versions button{font-size:clamp(11px,3.25vw,14px)}
+ #reuse .scenario{font-size:13px;min-height:5em;margin:16px 0 6px}
+ .materials{display:flex;flex-direction:column;gap:24px}
+ .materials li{display:grid;grid-template-columns:26% 1fr;gap:14px;align-items:center}
+ .materials .sample{height:90px}
+ .materials .sample:not(.sound) span{width:60px;height:60px}
+ .materials li+li:before{left:13%;top:-12px;font-size:17px;rotate:90deg;transform:none;translate:-50% -50%}
+ #reuse .materials small{margin:0;font-size:10px}
+ #reuse .materials h3{font-size:17px}
+ #reuse .materials p{font-size:13px;line-height:1.45}
+ #reuse .reuse-decision{display:block}
+ #reuse .reuse-decision p{margin-top:10px}
+}
+
+/* Original screen details and a retrospective copy proposal */
+.linghui-page #business{padding:60px 0}
+#business .eyebrow{margin:0 0 12px;font-size:12px}
+#business h2{line-height:1.12;letter-spacing:-.035em}
+#business .wait-lead{max-width:76ch;margin:16px 0 32px}
+.wait-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:3%}
+#business .wait-steps button{width:100%;overflow:hidden;border-radius:8px;padding:0;display:block;border:0}
+#business .wait-steps img{width:100%;height:auto;aspect-ratio:1.26;object-fit:cover}
+#business .wait-steps h3{margin:18px 0 8px;font-size:22px}
+#business .wait-steps p,#business .credit-review p:not(.eyebrow){line-height:1.6;font-size:15px}
+#business .wait-note{font-size:12px;margin:18px 0 32px}
+#business .credit-review{border-top:1px solid #c7bfce;display:grid;grid-template-columns:1fr 2.1fr;gap:4%;padding:30px 0}
+#business .credit-review h3{font-size:clamp(25px,2.4vw,34px);line-height:1.16}
+.credit-review figure{margin:20px 0;border-left:3px solid #816499;padding-left:18px}
+#business .credit-review figcaption{margin:0 0 6px;text-align:left;font-size:12px}
+.credit-review blockquote{font:normal 21px/1.35 Georgia,serif;margin:0}
+#business details{border-top:1px solid #c7bfce;padding-top:16px}
+#business summary{cursor:pointer;font-weight:500}
+#business .commerce{margin-top:25px}
+@media(max-width:760px){
+ .linghui-page #business{padding:40px 0}
+ .wait-steps{grid-template-columns:1fr;gap:28px}
+ #business .credit-review{display:block}
+ #business .credit-review h3{margin-bottom:16px}
+ #business .wait-steps h3{margin-top:12px}
+ #business .wait-steps button{max-width:400px}
+}
+
+/* Delivery review and proposed study */
+.linghui-page #reflection{padding:54px 0 62px;border-top:1px solid #cbc5ce}
+#reflection .eyebrow{font-size:12px;margin:0 0 14px}
+#reflection h2{line-height:1.12;letter-spacing:-.035em;text-wrap:balance}
+#reflection .build-review,#reflection .next-study{display:grid;grid-template-columns:1fr 1fr;gap:7%}
+#reflection .build-review{margin:36px 0 48px}
+#reflection p:not(.eyebrow){font-size:15px;line-height:1.68}
+#reflection p+p,#reflection p+h3:not(#study-title){margin-top:18px}
+#reflection .build-notes{border-left:1px solid #cbc5ce;padding-left:9%}
+#reflection .build-notes h3{font-size:22px;margin-bottom:6px}
+#reflection .next-study{background:#202122;padding:4%;align-items:center;border-radius:8px}
+#reflection .next-study p{color:#e4e1e8}
+#reflection .next-study .eyebrow,#reflection .next-study a{color:#c2fb45}
+#reflection #study-title{font-size:clamp(26px,2.6vw,40px);line-height:1.18;color:#faf8f1;text-wrap:balance;letter-spacing:-.02em}
+#reflection .next-study a{display:inline-block;font-size:14px;margin-top:20px;text-decoration:underline;text-underline-offset:5px}
+#reflection .next-study a:focus-visible{outline-color:#c2fb45}
+@media(max-width:760px){
+ .linghui-page #reflection{padding:36px 0}
+ #reflection .build-review,#reflection .next-study{grid-template-columns:1fr;gap:24px}
+ #reflection .build-review{margin:22px 0 30px}
+ #reflection .build-notes{padding:20px 0 0;border:0;border-top:1px solid #cbc5ce}
+ #reflection .next-study{padding:26px 20px}
+ #reflection p:not(.eyebrow){font-size:14px}
+}
+
+/* Reading order and side-by-side screen comparisons */
+.case-links{display:flex;flex-wrap:wrap;gap:0 24px}
+.case-links a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:500;color:#5a386f;text-decoration:underline;text-underline-offset:5px}
+.case-links a:hover{text-decoration-thickness:2px}
+.linghui-page #reuse{scroll-margin-top:0}
+#context>.intro h2,#visual h2{text-wrap:balance;line-height:1.1;letter-spacing:-.035em}
+.linghui-page #visual{display:grid;grid-template-columns: .85fr 1.15fr;gap:7%;align-items:center;padding:64px 0}
+#visual .eyebrow{margin:0 0 12px;font-size:12px}
+#visual p:not(.eyebrow){margin-top:16px;font-size:15px;line-height:1.65;max-width:44ch}
+#visual .mode-pair{display:grid;grid-template-columns:1fr 1fr;gap:9%;padding:7% 9% 5%;background:#eae2f1;border-radius:8px}
+#visual .phone{width:100%;max-width:226px;margin:auto}
+#visual figcaption{text-align:center;margin:12px 0 0;font-size:13px}
+#business .wait-steps article{min-width:0}
+@media(max-width:760px){
+ .case-links{gap:0 16px}
+ .case-links a{font-size:clamp(11px,3.25vw,14px)}
+ .linghui-page .opening{padding-bottom:40px;gap:18px}
+ .linghui-page .opening .lead{margin-bottom:5px}
+ .linghui-page #context>.intro{margin-bottom:24px}
+ .linghui-page #context .problem-study .phone{max-width:146px}
+ #context .decisions b{font-size:17px}
+ #context .decisions p,#business .wait-lead,#visual p:not(.eyebrow),#reuse .reuse-intro{font-size:14px;line-height:1.6}
+ #reuse .scenario{min-height:3.5em}
+ #business .wait-steps article{display:grid;grid-template-columns:38% 1fr;column-gap:5%;align-content:start}
+ #business .wait-steps button{grid-row:1/3;align-self:start}
+ #business .wait-steps h3{font-size:18px;margin:0 0 6px;line-height:1.15}
+ #business .wait-steps p{font-size:13px;line-height:1.52}
+ #business .wait-steps img{aspect-ratio:1.13}
+ #business .wait-note{line-height:1.5}
+ #business .credit-review p:not(.eyebrow){font-size:14px}
+ .linghui-page #visual{padding:40px 0;grid-template-columns:1fr;gap:24px}
+ #visual .mode-pair{gap:6%;padding:6%}
+ #visual figcaption{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){html:has(.linghui-page){scroll-behavior:auto}}

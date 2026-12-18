@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Linghui AI · From features to a complete creation journey</title><meta name="description" content="Linghui AI product design case study: positioning, staged avatar creation, asset reuse, membership and credits."><link rel="stylesheet" href="../assets/linghui-ai/case/style.css?v=en-sync-32"><link rel="stylesheet" href="../project-entry.css?v=en-sync-32"><script src="../project-entry.js?v=en-sync-32-email1"></script><link rel="stylesheet" href="../scrapbook.css?v=theme-folder-34"><link rel="stylesheet" href="../english.css?v=en-sync-32"><link rel="stylesheet" href="../english-type.css?v=18"></head><body class="project-detail linghui-page"><a class="skip" href="#context">Skip the cover</a><header class="site-header project-sticker-header" aria-label="Project navigation">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Linghui AI · Designing an avatar video workflow</title><meta name="description" content="How I designed Linghui AI so creators could reuse an avatar or voiceover across videos and leave while a video renders."><link rel="stylesheet" href="../assets/linghui-ai/case/style.css?v=en-sync-32"><link rel="stylesheet" href="../project-entry.css?v=en-sync-32"><script src="../project-entry.js?v=20261218"></script><link rel="stylesheet" href="../scrapbook.css?v=theme-folder-34"><link rel="stylesheet" href="../english.css?v=en-sync-32"><link rel="stylesheet" href="../english-type.css?v=18"><link rel="stylesheet" href="../assets/linghui-ai/case/overview.css?v=reading-6"><link rel="stylesheet" href="../assets/linghui-ai/case/demo.css?v=next2"><script defer src="../assets/linghui-ai/case/demo.js?v=next2"></script></head><body class="project-detail linghui-page"><a class="skip" href="#context">Skip the cover</a><header class="site-header project-sticker-header" aria-label="Project navigation">
       <a class="project-sticker" href="../index.html">Back to home</a>
       <details class="project-contact">
         <summary class="project-sticker">Contact</summary>
@@ -9,13 +9,193 @@
           <span class="project-copy-status" role="status" aria-live="polite"></span>
         </div>
       </details>
-    </header><main id="top"><section class="hero wrap"><div class="hero-copy"><p class="eyebrow">LINGHUI AI · PRODUCT DESIGN</p><h1>A clearer path<br>to creating with AI.</h1><p>From discovering capabilities to making avatar videos,<br>connect separate features into a creation journey people can complete and repeat.</p><a class="link text-link" href="#context">Read the design process ↗</a></div><div class="hero-art cover-stage"><button class="image-button" aria-label="Enlarge: Linghui AI project cover"><img src="../assets/project-linghui-ai-cover.png" alt="Linghui AI creation platform shown on a handheld phone" fetchpriority="high" width="1448" height="1086"></button></div></section><div class="meta wrap"><div><small>My role</small><strong>Sole designer · Product decision-making</strong></div><div><small>Scope</small><strong>Product documentation / Interaction / Visual design / QA</strong></div><div><small>Collaboration</small><strong>Delivery primarily with engineering</strong></div><div><small>Project status</small><strong>Released · User promotion not yet launched</strong></div></div>
-<section class="wrap chapter" id="context"><div class="intro"><h2>Build on existing capabilities,<br>find the focus for creation.</h2><p>Linghui AI was originally called “AI Expert”. When I joined, it already had a foundation for text-to-image, text-to-video and image-to-image creation. The team wanted to add digital avatars and lip-sync capabilities to make video production easier for online sellers, talking-head creators and individuals with promotional needs.</p></div><div class="strategy"><article><span>Encourage first attempts</span><h3>Accessible image and video creation</h3><p>Use text, images and creative templates to make AI capabilities easy to understand.</p></article><div class="connector" aria-hidden="true">→</div><article><span>Serve a clear production need</span><h3>Repeatable avatar video creation</h3><p>Organise reusable workflows around avatars, voiceovers and spoken content.</p></article></div><p class="note">This was the product strategy: the team wanted to release avatar capabilities quickly to respond to the market opportunity.</p>
-<div class="research"><h3>Identify improvements through competitor research and hands-on use</h3><div class="research-row"><b>Avatar workflows</b><span>Chanjing · AImax</span><p>Study the steps for avatar creation, voiceovers and video generation.</p></div><div class="research-row"><b>Multi-purpose creation platforms</b><span>Jimeng · Kling · Xiaoyunque</span><p>Review information architecture, image and video generation, and avatar capabilities.</p></div><div class="research-row"><b>Creative content trends</b><span>Popular AI formats on social media</span><p>Explore effects users can recognise and use them to inform templates and example content.</p></div><p class="note">Problem identification came from competitor analysis and my end-to-end review of the existing product. No formal user interviews or usability tests were conducted.</p></div></section>
-<section class="chapter tinted" id="home"><div class="wrap"><div class="intro"><h2>The homepage should answer:<br>what can I create here?</h2><p>The old homepage combined creation tools with general AI chat, blurring its focus. I prioritised avatar customisation and talking-avatar videos, then organised image and video generation. Effects and example projects made possible outputs more tangible.</p></div><div class="home-study"><div class="before"><figure class="phone "><button class="image-button" aria-label="Enlarge: Before: repeated tool entries mixed with general chat"><img src="../assets/linghui-ai/case/assets/before-home.png" alt="Before: repeated tool entries mixed with general chat" loading="lazy" width="750" height="1624"></button><figcaption>Before: repeated tool entries mixed with general chat</figcaption></figure></div><figure class="phone "><button class="image-button" aria-label="Enlarge: After: core capabilities, effects and inspiration"><img src="../assets/linghui-ai/case/assets/home.png" alt="After: core capabilities, effects and inspiration" loading="lazy" width="750" height="1624"></button><figcaption>After: core capabilities, effects and inspiration</figcaption></figure></div><div class="home-annotations"><article><small>Capability priorities</small><h3>Give avatars a clear entry point</h3><p>Place avatar customisation and talking-avatar videos at the centre, supported by image and video generation.</p></article><article><small>Understanding the product</small><h3>Explain possibilities through examples</h3><p>Show creative effects and other people’s work beneath the tools so users can see what they could produce.</p></article><article><small>Positioning decisions</small><h3>Focus on content creation</h3><p>Adjust the prominence of general chat so the homepage supports the platform’s core creative purpose.</p></article></div></div></section>
-<section class="wrap chapter" id="creation"><div class="intro"><h2>From “all the features are here”<br>to “I know what to do next”.</h2><p>The old talking-avatar page combined video, voiceover and generation settings. Sub-features also opened separate workflows, making sequence and progress difficult to judge. I divided production into stages and kept step guidance visible throughout.</p></div><div class="problem-study"><figure class="phone "><button class="image-button" aria-label="Enlarge: Old talking-avatar flow: configuration on one page"><img src="../assets/linghui-ai/case/assets/before-creation.png" alt="Old talking-avatar flow: configuration on one page" loading="lazy" width="750" height="1624"></button><figcaption>Old talking-avatar flow: configuration on one page</figcaption></figure><div><h3>Three breaks I found in the original journey</h3><ol class="decisions"><li><b>Before starting: no overview</b><p>Users did not know what to prepare or how far they were from completion.</p></li><li><b>During creation: disconnected subtasks</b><p>Opening voiceover and other sub-features meant completing another workflow, interrupting the main task.</p></li><li><b>After interruption: work was hard to resume</b><p>Users had to prepare content again, with no clear way to save and reuse outputs from each stage.</p></li></ol></div></div>
-<div class="flow-explorer"><div class="switch" role="group" aria-label="Choose a creation path"><button data-flow="ip" aria-pressed="true">Custom avatar</button><button data-flow="talk" aria-pressed="false">Talking-avatar video</button></div><h3 id="flow-title">Create a reusable avatar from one photograph</h3><p id="flow-copy">Upload a photo and create an avatar, then configure the script and voiceover before generating the video.</p><div class="screen-sequence" id="flow-screens"><figure class="phone "><button class="image-button" aria-label="Enlarge: Before starting: preview the steps"><img src="../assets/linghui-ai/case/assets/avatar-custom-1-0.png" alt="Before starting: preview the steps" loading="lazy" width="750" height="1624"></button><figcaption>Before starting: preview the steps</figcaption></figure><figure class="phone "><button class="image-button" aria-label="Enlarge: During creation: choose an avatar style"><img src="../assets/linghui-ai/case/assets/avatar-custom-2-1.png" alt="During creation: choose an avatar style" loading="lazy" width="750" height="1624"></button><figcaption>During creation: choose an avatar style</figcaption></figure><figure class="phone "><button class="image-button" aria-label="Enlarge: During setup: enter a script and voiceover"><img src="../assets/linghui-ai/case/assets/avatar-custom-3-1.png" alt="During setup: enter a script and voiceover" loading="lazy" width="750" height="1624"></button><figcaption>During setup: enter a script and voiceover</figcaption></figure><figure class="phone "><button class="image-button" aria-label="Enlarge: After submission: view generation progress"><img src="../assets/linghui-ai/case/assets/avatar-custom-4.png" alt="After submission: view generation progress" loading="lazy" width="750" height="1624"></button><figcaption>After submission: view generation progress</figcaption></figure></div><p class="note">Progress percentages and waiting times shown in the designs are illustrative, not measured generation performance.</p></div></section>
-<section class="wrap chapter learning"><div class="intro"><h2>Explain the first time,<br>start directly the next time.</h2><p>I separated the introductory instructions from in-flow step guidance. A first-use page establishes expectations; returning users can skip it while retaining access to instructions when needed.</p></div><div class="journey"><article><span>First creation</span><h3>Understand, then create</h3><p>Preview steps and results → Prepare assets → Configure content → Generate</p></article><article><span>Returning creation</span><h3>Reuse outputs and start directly</h3><p>Choose an existing avatar or video → Configure new content → Generate</p></article></div><div class="reuse"><h3>Make avatars and voiceovers the starting point for the next creation.</h3><p>I proposed and refined saving outputs at each stage. Generated avatars and voiceovers remain available for later selection and video creation. Once avatar generation begins, users can leave rather than stay on the waiting screen.</p><div class="asset-path"><span>Generate an avatar<br><small>Save as a reusable asset</small></span><b>＋</b><span>Synthesise a voiceover<br><small>Keep generated outputs</small></span><b>→</b><span>Make a video<br><small>Combine existing outputs</small></span></div><p class="note">This saves generated assets. It does not automatically restore every unsubmitted script, style choice or other draft setting.</p></div><aside class="tradeoff"><span>First-release trade-off</span><h3>Keep output reuse; defer original upload management.</h3><p>I proposed upload history and deletion controls. Given development effort and the goal of launching quickly, we deferred those management features. Saving and reusing generated avatars and voiceovers shipped as part of the creation workflow.</p></aside></section>
-<section class="chapter tinted" id="business"><div class="wrap"><div class="intro"><h2>Before users generate,<br>explain cost and eligibility.</h2><p>Beyond UI design, I helped define membership benefits, credit costs and payment timing, and wrote product documentation. Users need to distinguish two things: how many credits a generation costs, and whether a feature requires membership.</p></div><div class="commerce"><div class="commerce-copy"><article><span>Eligibility</span><h3>Explain membership requirements early</h3><p>State the conditions before users enter a member-only feature, rather than revealing the restriction at the end.</p></article><article><span>Generation cost</span><h3>Show credit costs on the generate button</h3><p>Present the required credits before submission, then deduct them according to the rules when generation is requested.</p></article><article><span>Payment continuity</span><h3>Return to the existing creation flow</h3><p>A modal guides membership activation, then returns users to continue generation.</p></article><p class="note">The business rule was that failed generations should not consume credits. Failure feedback and credit explanations were not fully designed at the time and remain areas for improvement.</p></div><div class="commerce-images"><figure class="phone "><button class="image-button" aria-label="Enlarge: Account: membership and credits"><img src="../assets/linghui-ai/case/assets/membership-1.png" alt="Account: membership and credits" loading="lazy" width="750" height="1624"></button><figcaption>Account: membership and credits</figcaption></figure><figure class="phone "><button class="image-button" aria-label="Enlarge: Subscription: benefits and purchase options"><img src="../assets/linghui-ai/case/assets/membership-2.png" alt="Subscription: benefits and purchase options" loading="lazy" width="750" height="1624"></button><figcaption>Subscription: benefits and purchase options</figcaption></figure></div></div></div></section>
-<section class="wrap chapter" id="visual"><div class="intro"><h2>Keep discovery light,<br>keep creation focused.</h2><p>Main feature pages use light backgrounds, while creation workflows use dark backgrounds to distinguish browsing from making. I retained the existing brand colour and adjusted brightness and saturation to maintain recognition and consistency within launch constraints.</p></div><div class="visual-pair"><div><figure class="phone "><button class="image-button" aria-label="Enlarge: Light: discover features, effects and examples"><img src="../assets/linghui-ai/case/assets/home-scroll.png" alt="Light: discover features, effects and examples" loading="lazy" width="750" height="1624"></button><figcaption>Light: discover features, effects and examples</figcaption></figure><h3>Discover and choose</h3><p>Use content and entry-point hierarchy to help people understand the platform.</p></div><div><figure class="phone "><button class="image-button" aria-label="Enlarge: Dark: preview video, edit scripts and configure voices"><img src="../assets/linghui-ai/case/assets/talking-avatar-2-1.png" alt="Dark: preview video, edit scripts and configure voices" loading="lazy" width="750" height="1624"></button><figcaption>Dark: preview video, edit scripts and configure voices</figcaption></figure><h3>Focus on the current creation</h3><p>Keep the preview and current task prominent, with continuous step guidance.</p></div></div></section>
-<section class="wrap chapter" id="reflection"><div class="intro"><h2>Deliver a complete experience,<br>identify what to validate next.</h2><p>As the sole designer, I made product decisions, worked with engineering through delivery and reviewed the complete creation journey. During QA, I identified and helped resolve issues with back navigation.</p></div><div class="delivery"><h3>From product definition to release</h3><dl><div><dt>Product definition</dt><dd>Competitor analysis, feature organisation, workflows, membership and credit rules, and product documentation.</dd></div><div><dt>Design delivery</dt><dd>Homepage, avatar customisation, talking-avatar videos, effects, membership and credits, account pages, design guidelines and promotional pages.</dd></div><div><dt>Engineering collaboration</dt><dd>Scope the first release around development effort, follow implementation and validate the design workflows.</dd></div><div><dt>Actual status</dt><dd>The product was released without user promotion; usage mainly came from internal staff. There is not yet enough evidence to assess market performance.</dd></div></dl></div><div class="reflections"><article><small>Visual reflection</small><h3>Reassess the primary colour</h3><p>Development constraints led us to retain the original primary colour. Looking back, I see room to improve the palette and overall visual direction, particularly its relationship with creative content.</p></article><article><small>Workflow reflection</small><h3>Remove more unnecessary steps</h3><p>Step-by-step guidance established a basic path, but the flow can be simpler. Observing real tasks could reveal steps to combine or choices to reduce through defaults.</p></article><article><small>Experience gaps</small><h3>Complete failure handling and asset management</h3><p>Improve failure feedback and credit explanations, then reassess priorities for upload history and deletion controls.</p></article></div><p class="closing">Help people understand, complete,<br>and carry their work into the next creation.</p></section></main><footer class="wrap"><b>Linghui AI · Product Design Case Study</b><a href="#top">Back to top ↑</a><p>Based on the actual project and retrospective. Screens retain the version designed at the time; future improvements are not presented as shipped outcomes.</p></footer><dialog id="lightbox" aria-label="Enlarged interface"><button id="close-lightbox" autofocus>Close ×</button><div class="lightbox-scroll"><img id="lightbox-img" alt=""></div><p id="lightbox-caption"></p></dialog><script src="../assets/linghui-ai/case/app.js?v=en-sync-32"></script><script src="../cover-media.js?v=en-sync-32"></script><script src="../text-content.js?v=en-sync-32"></script></body></html>
+    </header><main id="top">
+<section class="wrap opening">
+<div><p class="eyebrow">Linghui AI · Video creation</p>
+<h1>Making the next avatar video easier</h1>
+<p class="lead">A seller has a new script for the same on-screen character. Why upload the photo again? I redesigned Linghui AI so creators could reuse the avatar, the voiceover or both.</p>
+<div class="case-links"><a href="#reuse">Explore reuse ↓</a><a href="#prototype" hidden>Try the prototype ↓</a></div></div>
+<div class="samples">
+<figure><button class="image-button" aria-label="Enlarge avatar selection"><img src="../assets/linghui-ai/case/assets/avatar-custom-2-1.png" alt="Choosing a visual style for an avatar"></button><figcaption>Choose a style</figcaption></figure>
+<figure><button class="image-button" aria-label="Enlarge voice controls"><img src="../assets/linghui-ai/case/assets/avatar-custom-3-1.png" alt="Adding a script and choosing a voice for the avatar"></button><figcaption>Add a voice</figcaption></figure>
+</div></section>
+<div class="meta wrap">
+<div><small>My role</small><strong>Sole designer</strong></div>
+<div><small>Scope</small><strong>Product planning &amp; design</strong></div>
+<div><small>With engineering</small><strong>Scoping &amp; QA</strong></div>
+<div><small>Outcome</small><strong>Internal use only</strong></div></div>
+<section class="wrap chapter" id="context">
+<div class="intro"><p class="eyebrow">Workflow review</p><h2>Three questions the original flow left open</h2>
+<p>To add avatars and lip-sync to Linghui AI, I reviewed the existing video workflow and compared it with other creation tools.</p></div>
+<div class="problem-study"><figure class="phone "><button class="image-button" aria-label="Enlarge: Original video setup"><img src="../assets/linghui-ai/case/assets/before-creation.png" alt="Original video setup" loading="lazy" width="750" height="1624"></button><figcaption>Original video setup</figcaption></figure><div><ol class="decisions">
+<li><b>What do I need before I start?</b><p>Video and voice settings appeared all at once. I added an optional guide showing what to prepare.</p></li>
+<li><b>Where am I in the process?</b><p>Voice setup took creators into a separate flow. I kept the current step visible throughout.</p></li>
+<li><b>What can I use again?</b><p>Each video started from scratch. I proposed saving the avatar and voiceover separately.</p></li>
+</ol><p class="note">I framed these questions during my review. We didn’t run interviews or usability tests.</p></div></div>
+<details><summary>How I compared creation tools</summary>
+<p>I traced avatar setup, voice selection and generation in Chanjing and AImax. In Jimeng, Kling and Xiaoyunque, I looked at how creators discover the right tool among several ways to generate an image or video.</p></details>
+<details><summary>How the homepage changed</summary><section class="chapter tinted" id="home"><div class="wrap"><div class="intro"><h2>The homepage should answer:<br>what can I create here?</h2><p>The old homepage combined creation tools with general AI chat, blurring its focus. I prioritised avatar customisation and talking-avatar videos, then organised image and video generation. Effects and example projects made possible outputs more tangible.</p></div><div class="home-study"><div class="before"><figure class="phone "><button class="image-button" aria-label="Enlarge: Before: repeated tool entries mixed with general chat"><img src="../assets/linghui-ai/case/assets/before-home.png" alt="Before: repeated tool entries mixed with general chat" loading="lazy" width="750" height="1624"></button><figcaption>Before: repeated tool entries mixed with general chat</figcaption></figure></div><figure class="phone "><button class="image-button" aria-label="Enlarge: After: core capabilities, effects and inspiration"><img src="../assets/linghui-ai/case/assets/home.png" alt="After: core capabilities, effects and inspiration" loading="lazy" width="750" height="1624"></button><figcaption>After: core capabilities, effects and inspiration</figcaption></figure></div><div class="home-annotations"><article><small>Capability priorities</small><h3>Give avatars a clear entry point</h3><p>Place avatar customisation and talking-avatar videos at the centre, supported by image and video generation.</p></article><article><small>Understanding the product</small><h3>Explain possibilities through examples</h3><p>Show creative effects and other people’s work beneath the tools so users can see what they could produce.</p></article><article><small>Positioning decisions</small><h3>Focus on content creation</h3><p>Adjust the prominence of general chat so the homepage supports the platform’s core creative purpose.</p></article></div></div></section>
+</details></section>
+<section id="creation" aria-labelledby="paths-title">
+  <div class="wrap path-layout">
+    <div class="path-copy">
+      <p class="eyebrow">Interaction design</p>
+      <h2 id="paths-title">Start with a photo or a video</h2>
+      <div class="path-picker" role="group" aria-label="Source material">
+        <button data-flow="ip" aria-pressed="true">Photo to avatar</button>
+        <button data-flow="talk" aria-pressed="false">Video to lip-sync</button>
+      </div>
+      <div class="path-list" role="group" aria-label="Screens in the design walkthrough">
+        <button data-screen="0" aria-pressed="true"></button>
+        <button data-screen="1" aria-pressed="false"></button>
+        <button data-screen="2" aria-pressed="false"></button>
+        <button data-screen="3" aria-pressed="false"></button>
+      </div>
+      <div class="path-caption" aria-live="polite" aria-atomic="true">
+        <h3></h3><p></p>
+      </div>
+    </div>
+    <figure class="path-stage">
+      <button class="image-button" aria-label="Enlarge current design"><img width="750" height="1624" alt="Avatar creation introduction" src="../assets/linghui-ai/case/assets/avatar-custom-1-0.png"></button>
+      <figcaption><button data-shift="-1" aria-label="Previous screen">←</button><span></span><button data-shift="1" aria-label="Next screen">→</button></figcaption>
+    </figure>
+    <p class="path-note">Original interface designs. Progress and wait times are examples.</p>
+  </div>
+</section>
+<section class="wrap chapter learning" id="reuse" aria-labelledby="reuse-title">
+  <p class="eyebrow">Designing for reuse</p>
+  <h2 id="reuse-title">What changes on the next video?</h2>
+  <p class="reuse-intro">Saving the avatar and voiceover separately lets creators change one without recreating the other. Compare three examples below.</p>
+  <div class="versions" role="group" aria-label="Compare creation scenarios">
+    <button data-version="first" aria-pressed="false">First video</button>
+    <button data-version="script" aria-pressed="true">New script</button>
+    <button data-version="remix" aria-pressed="false">New avatar</button>
+  </div>
+  <div class="reuse-story" aria-live="polite" aria-atomic="true">
+    <p class="scenario"></p>
+    <ol class="materials">
+      <li><div class="sample portrait" aria-hidden="true"><span></span></div><div><small></small><h3></h3><p></p></div></li>
+      <li><div class="sample sound" aria-hidden="true"><span></span></div><div><small></small><h3></h3><p></p></div></li>
+      <li><div class="sample render" aria-hidden="true"><span></span></div><div><small></small><h3></h3><p></p></div></li>
+    </ol>
+  </div>
+  <div class="reuse-decision">
+    <h3>What gets saved?</h3>
+    <p>Only the generated avatar and voiceover carry over. If a creator leaves midway, unfinished scripts and unsaved style choices won’t come back.</p>
+  </div>
+</section>
+<section id="prototype" class="wrap" aria-labelledby="demo-title" hidden>
+  <p class="eyebrow">Interactive prototype · Retrospective exploration</p>
+  <h2 id="demo-title">Make the next video</h2>
+  <p class="demo-intro">I built this after the project to explore reuse and recovery. Make a preview, then keep the avatar or the narration for your next video. Clips are prerecorded. The demo recreates narration from the script and voice settings.</p>
+  <div class="studio" data-avatar="Mia">
+    <div class="monitor">
+      <div class="still"><span class="face" role="img" aria-label="Mia"></span><video muted playsinline loop preload="metadata" aria-hidden="true" hidden></video><span class="subtitle" dir="auto"></span></div>
+      <div class="transport"><span id="take"></span><span id="pace-label"></span></div>
+    </div>
+    <form id="editor">
+      <div class="kept" hidden>
+        <span class="state-label"></span>
+        <h3 tabindex="-1"></h3>
+        <p dir="auto"></p>
+      </div>
+      <fieldset id="cast-picker"><legend>Saved avatars</legend>
+      <div class="cast">
+        <label><input type="radio" name="avatar" value="Mia" checked><span class="face"></span>Mia</label>
+        <label><input type="radio" name="avatar" value="June"><span class="face"></span>June</label>
+        <label><input type="radio" name="avatar" value="Ink"><span class="face"></span>Ink</label>
+      </div></fieldset>
+      <div id="script-editor">
+      <div class="script-line"><label for="new-script">Script</label><span id="count"></span></div>
+      <textarea id="new-script" dir="auto" rows="3" maxlength="160" required>Our new travel mugs are here. Let me show you how the lid works.</textarea>
+      <fieldset><legend>Voice style</legend>
+        <div class="tones">
+          <label><input type="radio" name="tone" value="Calm" checked><span>Calm</span></label>
+          <label><input type="radio" name="tone" value="Upbeat"><span>Upbeat</span></label>
+        </div>
+      </fieldset>
+      </div>
+      <label class="failure"><input type="checkbox" id="fail-once"> Simulate a failed render</label>
+      <button class="primary">Generate preview →</button>
+      <button class="secondary return-preview" type="button" hidden>Back to last preview</button>
+    </form>
+    <div class="render-state" hidden>
+      <span class="state-label"></span>
+      <h3 tabindex="-1" role="status"></h3>
+      <progress max="100" aria-label="Simulated rendering progress"></progress>
+      <p class="message"></p>
+      <button class="primary" type="button"></button>
+      <div class="next-options" hidden>
+        <h4>What would you like to keep?</h4>
+        <button type="button" data-keep="avatar"><strong>Keep avatar</strong><span>Write a new script</span></button>
+        <button type="button" data-keep="voice"><strong>Keep voiceover</strong><span>Choose another avatar</span></button>
+      </div>
+      <button class="secondary" type="button">Edit video</button>
+    </div>
+  </div>
+</section>
+<section class="chapter tinted" id="business" aria-labelledby="wait-title">
+<div class="wrap">
+<p class="eyebrow">Designing for AI uncertainty</p>
+<h2 id="wait-title">Can I leave while it’s generating?</h2>
+<p class="wait-lead">Creators wait twice. After the avatar generates, they need to make a choice. After the video renders, they need to find it.</p>
+<div class="wait-steps">
+<article>
+<button class="image-button" aria-label="View full screen — Leave and come back"><img loading="lazy" width="750" height="1624" style="object-position:50% 39%" src="../assets/linghui-ai/case/assets/avatar-custom-2-2.png" alt="Avatar generation progress, estimated wait and a button to create another project"></button>
+<h3>Leave and come back</h3><p>I showed progress and an estimated wait, with a note that generation continues after leaving.</p>
+</article>
+<article>
+<button class="image-button" aria-label="View full screen — Choose a result"><img loading="lazy" width="750" height="1624" style="object-position:50% 85%" src="../assets/linghui-ai/case/assets/avatar-custom-2-3.png" alt="Generated portraits, avatar name and expression options"></button>
+<h3>Choose a result</h3><p>Creators compare portraits and pick an expression. The avatar stays visible as they write.</p>
+</article>
+<article>
+<button class="image-button" aria-label="View full screen — Find the video later"><img loading="lazy" width="750" height="1624" style="object-position:50% 100%" src="../assets/linghui-ai/case/assets/avatar-custom-4.png" alt="Video progress with a link to check status and an option to make another video"></button>
+<h3>Find the video later</h3><p>The screen points to the video in the creator’s profile and offers a shortcut to start another.</p>
+</article>
+</div>
+<p class="wait-note">Select a detail to see the full design. Progress and time estimates are illustrative.</p>
+<div class="credit-review">
+<div><p class="eyebrow">Proposed consumer version</p><h3>What if a paid generation fails?</h3></div>
+<div><p>We agreed to show the cost up front and charge nothing for a failed attempt. We left the failure message unfinished.</p>
+<figure><figcaption>Copy I’d test next</figcaption><blockquote>“We couldn’t generate your video. You haven’t been charged any credits.”</blockquote></figure>
+<p>I’d ask creators what happened to their balance and what they’d do next.</p></div>
+</div>
+<details><summary>Membership and credit designs</summary>
+<div class="commerce"><div class="commerce-copy">
+<article><h3>Before setup</h3><p>I proposed showing which features required membership before creators spent time preparing a video.</p></article>
+<article><h3>Before submission</h3><p>The plan was to show the credit cost on the Generate button. If someone needed to subscribe, they could do so in a modal and return to the current step.</p></article>
+</div><div class="commerce-images"><figure class="phone "><button class="image-button" aria-label="Enlarge: Account: membership and credits"><img src="../assets/linghui-ai/case/assets/membership-1.png?v=6fb96004" alt="Account: membership and credits" loading="lazy" width="750" height="1624"></button><figcaption>Account: membership and credits</figcaption></figure><figure class="phone "><button class="image-button" aria-label="Enlarge: Subscription: benefits and purchase options"><img src="../assets/linghui-ai/case/assets/membership-2.png" alt="Subscription: benefits and purchase options" loading="lazy" width="750" height="1624"></button><figcaption>Subscription: benefits and purchase options</figcaption></figure></div></div></details>
+</div></section>
+<section class="wrap chapter" id="visual" aria-labelledby="visual-title">
+<div><p class="eyebrow">Visual design</p><h2 id="visual-title">From browsing to editing</h2>
+<p>I used a light canvas for browsing examples and a dark one for editing, so the video preview stands out beside the script and voice controls.</p>
+<p>I kept the existing brand green and adjusted its brightness and saturation for each background.</p></div>
+<div class="mode-pair"><figure class="phone "><button class="image-button" aria-label="Enlarge: Light: discover features, effects and examples"><img src="../assets/linghui-ai/case/assets/home-scroll.png" alt="Light: discover features, effects and examples" loading="lazy" width="750" height="1624"></button><figcaption>Browse examples</figcaption></figure><figure class="phone "><button class="image-button" aria-label="Enlarge: Dark: preview video, edit scripts and configure voices"><img src="../assets/linghui-ai/case/assets/talking-avatar-2-1.png" alt="Dark: preview video, edit scripts and configure voices" loading="lazy" width="750" height="1624"></button><figcaption>Edit the video</figcaption></figure></div>
+</section>
+<section class="wrap chapter" id="reflection" aria-labelledby="delivery-title">
+  <p class="eyebrow">Working with engineering</p>
+  <h2 id="delivery-title">What made it into the first build?</h2>
+  <div class="build-review">
+    <div>
+      <p>I wrote the requirements, designed both flows and worked with engineering to decide what to save.</p>
+      <p>With limited engineering time, we prioritised assets creators could use directly in their next video. We deferred my proposal for upload history and file deletion.</p>
+    </div>
+    <div class="build-notes">
+      <h3>What I caught in QA</h3>
+      <p>While testing the full creation flow, I found a navigation bug when going back one step. I worked with the engineers to fix it.</p>
+      <h3>What we could verify</h3>
+      <p>Linghui AI became an internal tool and never launched publicly. I could check that reuse worked in the build. I still wanted to know if creators would find it on their own.</p>
+    </div>
+  </div>
+  <aside class="next-study" aria-labelledby="study-title">
+    <div>
+      <p class="eyebrow">Proposed usability test</p>
+      <h3 id="study-title">“Make another video with the same character, this time with a new message.”</h3>
+    </div>
+    <div>
+      <p>I’d give creators this task right after they finish their first video, without telling them where to look.</p>
+      <p>Would they find their saved avatar or upload the photo again? Before rendering, I’d ask what they expect to change.</p>
+      <a href="#reuse">Revisit the reuse scenarios ↑</a>
+    </div>
+  </aside>
+</section></main><footer class="wrap"><b>Linghui AI · Product Design Case Study</b><a href="#top">Back to top ↑</a><p>Project screens shown with reconstructed gallery thumbnails. Linghui AI was used internally.</p></footer><dialog id="lightbox" aria-label="Enlarged interface"><button id="close-lightbox" autofocus>Close ×</button><div class="lightbox-scroll"><img id="lightbox-img" alt=""></div><p id="lightbox-caption"></p></dialog><script src="../assets/linghui-ai/case/app.js?v=reading-6"></script><script src="../cover-media.js?v=en-sync-32"></script><script src="../text-content.js?v=en-sync-32"></script></body></html>

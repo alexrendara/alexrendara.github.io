@@ -65,7 +65,7 @@
     if (!document.querySelector('#board') && url.origin===location.origin && url.pathname===homeTarget.pathname && !url.hash) {
       event.preventDefault();if(navigating)return;navigating=true;
       try{
-        sessionStorage.setItem('portfolio-board-return','1');
+        if(document.referrer.startsWith(new URL('../board.html',location.href).href)) sessionStorage.setItem('portfolio-board-return','1');
         const previous=JSON.parse(sessionStorage.getItem('portfolio-home-departure')||'null');
         if(previous&&previous.project===location.href&&previous.home===document.referrer&&history.length>1){history.back();return;}
       }catch{}
@@ -73,7 +73,7 @@
     }
     if (url.origin !== location.origin || !/\/projects\/[^/]+\.html$/.test(url.pathname)) return;
     // Native navigation starts immediately and does not wait for an entire hidden iframe.
-    if(document.querySelector('#board'))try{sessionStorage.setItem('portfolio-home-departure',JSON.stringify({home:location.href,project:url.href}));}catch{}
+    if(document.querySelector('#board, #selected-work'))try{sessionStorage.setItem('portfolio-home-departure',JSON.stringify({home:location.href,project:url.href}));}catch{}
     document.dispatchEvent(new Event('portfolio:depart'));
 
   });

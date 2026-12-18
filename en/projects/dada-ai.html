@@ -1,0 +1,250 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dada AI · From meeting recordings to shared knowledge</title><meta name="description" content="Designing Dada AI’s shared libraries, file management and document previews for mobile and desktop."><link rel="stylesheet" href="../assets/dada-ai/case/style.css?v=size-7"><link rel="stylesheet" href="../project-entry.css?v=hero-8"><script src="../project-entry.js?v=20261218"></script><link rel="stylesheet" href="../scrapbook.css?v=theme-folder-34"><link rel="stylesheet" href="../english-type.css?v=18"><link rel="stylesheet" href="../assets/dada-ai/case/overview.css?v=delivery6b"><link rel="stylesheet" href="../assets/dada-ai/case/library.css?v=2"><script defer src="../assets/dada-ai/case/library.js?v=2"></script></head><body class="project-detail dada-page"><a class="skip" href="#context">Skip to the case study</a><header class="site-header project-sticker-header" aria-label="Project navigation">
+      <a class="project-sticker" href="../index.html">Back to home</a>
+      <details class="project-contact">
+        <summary class="project-sticker">Contact</summary>
+        <div class="project-contact-panel">
+          <button type="button" data-project-copy><small>Email · Click to copy</small>13416359819@163.com</button>
+          <div><small>WeChat</small>O15914231459</div>
+          <a href="https://www.linkedin.com/in/lillia-656853227/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <span class="project-copy-status" role="status" aria-live="polite"></span>
+        </div>
+      </details>
+    </header><main id="top"><section class="hero wrap" aria-labelledby="dada-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Dada AI · Knowledge management</p>
+    <h1 id="dada-title">From meeting recordings to <em>shared knowledge</em></h1>
+    <p class="hero-description">Dada AI transcribes meetings. I designed how people organise recordings, transcripts and notes, then move or copy them into shared libraries on web and mobile.</p>
+    <div class="dada-links"><a href="#prototype">Try the prototype ↓</a><a href="#management">Design decisions ↓</a><a href="#consistency">Compare devices ↓</a></div>
+  </div>
+  <div class="library-preview">
+    <button class="image-button web-shot" aria-label="Enlarge the Dada AI web workspace">
+      <img src="../assets/dada-ai/case/assets/pc-workspace.png" alt="Web · Dada AI workspace with recording tools and recent files" width="1440" height="900" fetchpriority="high">
+    </button>
+    <button class="image-button mobile-shot" aria-label="Enlarge mobile destination picker">
+      <img src="../assets/dada-ai/case/assets/mobile-folder.png" alt="Mobile · Choose a folder for the selected files" width="750" height="1624" fetchpriority="high">
+    </button>
+    <img id="hero-cat" src="../assets/project-dada-ai-cover-clear.webp?v=clear-1" alt="" width="240" height="240">
+    <p>File management · Web &amp; mobile</p>
+  </div>
+</section>
+<div class="meta wrap">
+  <div><span>My role</span><b>Interaction, visual and motion design</b></div>
+  <div><span>Scope</span><b>Web and new mobile features</b></div>
+  <div><span>Team</span><b>Product managers and engineers</b></div>
+  <div><span>Delivery</span><b>Launched on both platforms</b></div>
+</div>
+<section class="chapter wrap" id="context" aria-labelledby="context-title">
+  <p class="eyebrow">Project context</p>
+  <h2 id="context-title">What happens after a meeting ends?</h2>
+  <p class="meeting-example">Imagine you’ve just finished a project review. You want to keep the recording in your own library and share the summary and slides with your team. How do you know where the files will go and who can edit them?</p>
+  <ol class="meeting-path">
+    <li><a href="#management">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="6"/><path d="M9 15v3m3.5-7v10m3.5-13v16m3.5-12v8m3.5-6v4"/></svg>
+      <h3>Choose what to share</h3>
+      <p>Select the summary and slides together. Keep the recording private.</p>
+    </a></li>
+    <li><a href="#destination">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 25V8a2 2 0 0 1 2-2h8l3 4h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M11 18h10m-4-4 4 4-4 4"/></svg>
+      <h3>Copy to a shared library</h3>
+      <p>Pick the team’s folder and check the copies without losing the originals.</p>
+    </a></li>
+    <li><a href="#sharing">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="11" r="5"/><path d="M3 26c0-10 18-10 18 0M21 6a5 5 0 0 1 0 10m2 3q6 1 6 7"/></svg>
+      <h3>Check access</h3>
+      <p>Teammates can join through a link. Editing requires a manager’s approval.</p>
+    </a></li>
+  </ol>
+  <div class="library-brief">
+    <h3>Beyond the team</h3>
+    <p>Educators could also share a library with readers outside Dada. The business goal was to let readers preview paid documents and decide whether to subscribe.</p>
+  </div>
+  <details><summary>How I made design decisions</summary>
+    <p>I reviewed the product requirements and compared similar tools. I mapped the mobile flows first, adapted them for the web and walked through both with the team. We didn’t run formal interviews or a conversion experiment. The meeting above is an example.</p>
+  </details>
+</section>
+<section class="chapter ink-section" id="management" aria-labelledby="file-title">
+<div class="wrap">
+  <p class="eyebrow">Interaction design · Move and copy</p>
+  <h2 id="file-title">Which files, and where should they go?</h2>
+  <div class="file-choice">
+    <div>
+      <h3>Recognising files in a long list</h3>
+      <p>A document icon tells me the file type. When several documents have similar names, I need another clue to tell them apart.</p>
+      <p>I proposed showing a miniature of the page or image beside its name. Recordings, folders and notes keep their familiar icons.</p>
+      <div class="file-switch" role="group" aria-label="Compare file list designs">
+        <button aria-pressed="false" data-list="icons">Icons only</button>
+        <button aria-pressed="true" data-list="previews">With previews</button>
+      </div>
+    </div>
+    <figure>
+      <div class="file-crop">
+        <img src="../assets/dada-ai/case/assets/mobile-select.png" alt="Mobile selection list with audio, document, folder, image and note rows" width="750" height="1624">
+        <svg class="doc-symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M14 3v5h4M9 12h6m-6 4h6"/></svg>
+        <svg class="photo-symbol" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m4 18 6-5 3 2 4-5 4 5"/></svg>
+      </div>
+      <figcaption aria-live="polite">Original design · Document and image thumbnails</figcaption>
+    </figure>
+  </div>
+  <div class="destination" id="destination">
+    <h3>Where should the folder picker open?</h3>
+    <p>A nearby folder is easy to reach from the current location. Switching libraries is harder. I proposed starting both Move and Copy at the library list so people could pick a library first, then drill down to the right folder.</p>
+  </div>
+  <div class="path-comparison">
+    <article><span>Initial flow · Start at the source</span><h3>Backtrack to switch libraries</h3><p>Current library<i>→</i>Go back<i>→</i>Library list<i>→</i>Destination</p></article>
+    <article class="chosen"><span>Final design · Start at the library list</span><h3>Choose the library first</h3><p>Library list<i>→</i>Target library<i>→</i>Destination</p></article>
+  </div>
+  <p class="note">Reconstructed paths. This removes backtracking for cross-library moves. We didn’t measure task time.</p>
+  <div class="mobile-sequence"><figure class="phone"><button class="image-button" aria-label="Enlarge: Select files · Move or copy"><img src="../assets/dada-ai/case/assets/mobile-select.png" alt="Select files · Move or copy" loading="lazy" width="750" height="1624"></button><figcaption>Select files · Move or copy</figcaption></figure><figure class="phone"><button class="image-button" aria-label="Enlarge: Choose a library"><img src="../assets/dada-ai/case/assets/mobile-move.png" alt="Choose a library" loading="lazy" width="750" height="1624"></button><figcaption>Choose a library</figcaption></figure><figure class="phone"><button class="image-button" aria-label="Enlarge: Confirm the folder"><img src="../assets/dada-ai/case/assets/mobile-folder.png" alt="Confirm the folder" loading="lazy" width="750" height="1624"></button><figcaption>Confirm the folder</figcaption></figure><figure class="phone"><button class="image-button" aria-label="Enlarge: Check the confirmation"><img src="../assets/dada-ai/case/assets/mobile-done.png" alt="Check the confirmation" loading="lazy" width="750" height="1624"></button><figcaption>Check the confirmation</figcaption></figure></div>
+  <div class="file-outcomes">
+    <div><h3>Feedback for batch actions</h3>
+      <p>A loading indicator shows that the operation is in progress. On success, people can jump to the destination. For exceptions, I chose the feedback based on whether the task could continue.</p>
+    </div>
+    <dl>
+      <div><dt>Duplicate name</dt><dd>Dada automatically renames the incoming file.</dd></div>
+      <div><dt>Some files fail</dt><dd>A toast tells people that only part of the batch went through.</dd></div>
+      <div><dt>Not enough storage</dt><dd>A dialog explains that there isn’t enough space for the files.</dd></div>
+      <div><dt>No edit access</dt><dd>A separate dialog prompts people to request permission to add files to the shared library.</dd></div>
+    </dl>
+  </div>
+
+</div>
+</section>
+<section class="wrap" id="prototype" aria-labelledby="lab-title">
+  <p class="eyebrow">Interactive prototype · Retrospective exploration</p>
+  <h2 id="lab-title">Share the files, keep the originals</h2>
+  <p class="lab-intro">Select the summary and slides. Copy them to <strong>Design team → Reviews</strong> and leave the recording in your library.</p>
+  <div class="lab-shell">
+    <div class="lab-bar">
+      <b><img src="../assets/dada-ai/case/assets/standing-source.png" width="34" height="34" alt="">Dada AI <span> / Libraries</span></b>
+      <button type="button" data-reset>↺ Reset demo</button>
+    </div>
+    <div class="lab-body">
+      <div class="lab-locations" role="group" aria-label="Browse sample libraries"></div>
+      <div class="lab-main"></div>
+    </div>
+    <div class="lab-toast" aria-hidden="true" hidden></div>
+    <div class="lab-status" role="status"></div>
+  </div>
+  <p class="lab-note">I built this demo after launch using sample files. Changes stay in this tab until you reset or reload.</p>
+  <details class="lab-help"><summary>Try other outcomes</summary>
+    <p>Copy the same file twice to see automatic renaming. Choose Research to try a permission request or Archive to see a storage warning. For a partial failure, select multiple files and enable the simulation in the destination picker.</p>
+  </details>
+  <dialog class="lab-picker" aria-labelledby="picker-title"></dialog>
+</section>
+<section class="chapter wrap" id="consistency" aria-labelledby="devices-title">
+  <p class="eyebrow">Cross-device design</p>
+  <h2 id="devices-title">One workflow, two ways to navigate</h2>
+  <p class="devices-intro">I designed the mobile flow first. On the web, I kept the same library categories and order of decisions, but used the extra space to keep the original folder in view.</p>
+  <div class="device-tasks" role="group" aria-label="Compare a task across devices">
+    <button data-task="home" aria-pressed="true">Browse libraries</button>
+    <button data-task="upload" aria-pressed="false">Add files</button>
+    <button data-task="transfer" aria-pressed="false">Move or copy</button>
+  </div>
+  <div class="transfer-steps" role="group" aria-label="Move or copy steps" hidden>
+    <button data-phase="select" aria-pressed="true">1. Select files</button>
+    <button data-phase="move" aria-pressed="false">2. Pick library</button>
+    <button data-phase="folder" aria-pressed="false">3. Confirm folder</button>
+  </div>
+  <div class="device-pair" aria-live="polite" aria-atomic="true">
+    <figure data-device="mobile">
+      <figcaption><h3>Mobile</h3><p></p></figcaption>
+      <button class="image-button"><img width="750" height="1624" loading="lazy" src="../assets/dada-ai/case/assets/mobile-home.png" alt="Mobile library sections"></button>
+    </figure>
+    <figure data-device="pc">
+      <figcaption><h3>Web</h3><p></p></figcaption>
+      <button class="image-button"><img width="1440" height="900" loading="lazy" src="../assets/dada-ai/case/assets/pc-home.png" alt="Web library tabs"></button>
+    </figure>
+  </div>
+  <p class="device-note"></p>
+</section>
+<section class="chapter tint" id="sharing" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="eyebrow">Sharing and permissions</p>
+    <h2 id="access-title">I’ve joined the library. What can I do?</h2>
+    <p class="access-intro">I separated library access from subscription benefits and editing rights. The distinction matters when someone can read a document but still needs permission to add files.</p>
+    <div class="access-menu" role="group" aria-label="Explore access requirements">
+      <button aria-pressed="true" aria-controls="joining"><strong>Open a file</strong><span>Join the library</span></button>
+      <button aria-pressed="false" aria-controls="membership"><strong>Read in full</strong><span>VIP for paid documents</span></button>
+      <button aria-pressed="false" aria-controls="editing"><strong>Add or edit files</strong><span>Manager approval</span></button>
+      <button aria-pressed="false" aria-controls="exporting"><strong>Export without limits</strong><span>VIP benefit</span></button>
+    </div>
+    <div class="access-view" aria-live="polite">
+      <article id="joining">
+        <div>
+          <h3>See what’s inside before joining</h3>
+          <p>When someone copies a shared link and returns to Dada, an invitation shows the library name, author and description. I let readers browse the file list before asking them to join.</p>
+          <p>Tapping a file as a visitor brings up a reminder to join. If readers dismiss the invitation, they can paste the link into search to find it again.</p>
+        </div>
+        <div class="access-shots"><figure><button class="image-button" aria-label="Enlarge: Invitation from a link"><img src="../assets/dada-ai/case/assets/mobile-share.png" width="750" height="1624" loading="lazy" alt="Invitation from a link"></button><figcaption>Invitation from a link</figcaption></figure><figure><button class="image-button" aria-label="Enlarge: Visitor view · Join to open"><img src="../assets/dada-ai/case/assets/mobile-visitor.png" width="750" height="1624" loading="lazy" alt="Visitor view · Join to open"></button><figcaption>Visitor view · Join to open</figcaption></figure></div>
+      </article>
+      <article id="membership" hidden>
+        <div>
+          <h3>Keep the reader’s place</h3>
+          <p>Joining lets readers open a paid document and preview it. I kept the text visible at the cutoff and showed how much remained, so readers could decide whether to subscribe.</p>
+          <p>The prompt groups download, library and storage benefits alongside the offer. After subscribing, readers can return to the document and keep reading.</p>
+        </div>
+        <div class="access-shots"><figure><button class="image-button" aria-label="Enlarge: Document preview · VIP benefits"><img src="../assets/dada-ai/case/assets/mobile-paywall.png" width="750" height="1624" loading="lazy" alt="Document preview · VIP benefits"></button><figcaption>Document preview · VIP benefits</figcaption></figure></div>
+      </article>
+      <article id="editing" hidden>
+        <div>
+          <h3>Who can add files to a shared library?</h3>
+          <p>Imagine moving meeting notes into a team library you’ve joined. Even with VIP, you need edit access from the library manager.</p>
+          <p>If you lack access, a dialog prompts you to request it. I kept this separate from the storage warning so people know which problem to resolve.</p>
+        </div>
+        <figure class="permission-map">
+          <div>Move files to a shared library</div>
+          <strong>Can you edit this library?</strong>
+          <div class="branches"><div><b>Yes</b>Confirm the move</div><div><b>No</b>Request edit access</div></div>
+          <figcaption>Illustrative decision flow · Moving files</figcaption>
+        </figure>
+      </article>
+      <article id="exporting" hidden>
+        <div>
+          <h3>Explain why the selection matters</h3>
+          <p>A batch can include someone else’s content. In this case, the export prompt identifies what triggered it and offers unlimited exports with VIP.</p>
+          <p>Readers can cancel or subscribe. Neither action changes who can edit the library.</p>
+        </div>
+        <figure class="export-detail"><div><img loading="lazy" width="630" height="1362" src="../assets/dada-ai/case/assets/export-membership.png" alt="The selection includes someone else’s content. Cancel or subscribe for unlimited exports."></div><figcaption>Export prompt · Detail from the mobile design</figcaption></figure>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="chapter mint" id="craft" aria-labelledby="craft-title">
+  <div class="wrap motion-layout">
+    <div>
+      <p class="eyebrow">AI in my design process</p>
+      <h2 id="craft-title">A familiar face while files move</h2>
+      <p>I drew new illustrations for Dada’s prompts, keeping the cat’s deadpan expression. I used GPT and Jimeng to turn that character into a short loading animation for file operations.</p>
+      <h3>Design guidelines and components</h3>
+      <p>I also used AI to help organise the design guidelines and components for the web and mobile interfaces.</p>
+    </div>
+    <div class="motion-stage"><img id="loading-pet" src="../assets/dada-ai/case/assets/loading-still.png" alt="Dada’s cat holding a fish skeleton while files load" width="480" height="480"><button class="motion-button" id="motion-toggle" aria-pressed="false">Play animation</button></div>
+  </div>
+</section>
+<section class="chapter wrap" id="outcome" aria-labelledby="qa-title">
+  <p class="eyebrow">Delivery and reflection</p>
+  <h2 id="qa-title">Why select the same files twice?</h2>
+  <div class="qa-story">
+    <div>
+      <h3>What I caught before launch</h3>
+      <p>During QA, I selected several files and tried to copy them to another library. The picker opened in the source library. I had to navigate back to find the other libraries, and leaving the flow meant selecting the files all over again.</p>
+    </div>
+    <div>
+      <h3>What we changed</h3>
+      <p>I raised this with the product and engineering team and proposed changing where the picker opened. We updated both Move and Copy so people could keep their selection while navigating from the full library list to a destination folder.</p>
+      <a href="#destination">Compare the two paths ↑</a>
+    </div>
+  </div>
+  <div class="release-scope"><h3>What shipped</h3>
+    <p>I designed the web experience and new mobile features for creating libraries, uploading and editing files, organising them in batches and sharing access. Readers could preview paid documents and return to them after subscribing.</p>
+  </div>
+  <aside class="next-check" aria-labelledby="check-title">
+    <div><p class="eyebrow">What I’d test next</p>
+      <h3 id="check-title">“Share the summary and slides with your team. Keep the original files in your own library.”</h3>
+    </div>
+    <div>
+      <p>I’d watch whether people choose Copy, find the team library and check where the files landed. Then I’d ask who they think can edit the copies and why.</p>
+      <a href="#sharing">Review the access rules ↑</a>
+    </div>
+  </aside>
+</section></main><footer class="wrap"><b>Dada AI · Knowledge management across devices</b><a href="#top">Back to top</a><p>Based on project discussions and original Figma designs. The screenshots retain the original Chinese interface, sample content and draft features.</p></footer><dialog id="lightbox" aria-label="Expanded preview"><div class="lightbox-top"><p id="lightbox-caption"></p><button id="close-lightbox" autofocus>Close ×</button></div><div class="lightbox-scroll"><img id="lightbox-img" alt=""></div></dialog><script src="../assets/dada-ai/case/app.js?v=access5"></script><script src="../cover-media.js?v=dada-1"></script><script src="../text-content.js?v=dada-1"></script></body></html>

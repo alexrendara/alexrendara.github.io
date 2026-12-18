@@ -13,7 +13,7 @@ board.addEventListener('loadedmetadata',event=>sizeCover(event.target),true);
 board.addEventListener('portfolio:cover-sized',event=>sizeCover(event.target),true);
 new MutationObserver(()=>board.querySelectorAll('.print-0 img,.print-0 video,.project-card img,.project-card video').forEach(sizeCover)).observe(board,{childList:true,subtree:true});
 const years=[
- {year:2026,x:510,y:220,color:'#b4d0ac',tilt:-5,images:['year-2026-cover.png','tongcheng-ai/footprint-album.png','tongcheng-ai/route-detail.png'],label:'AI attraction guides'},
+ {year:2026,x:510,y:220,color:'#b4d0ac',tilt:-5,images:['year-2026-cover.png','tongcheng-ai/footprint-album.png','project-dada-ai-cover-clear.webp'],label:'AI visitor guides and knowledge management'},
  {year:2025,x:530,y:850,color:'#bca4da',tilt:4,images:['year-2025-cover.png','project-linghui-ai-cover.png','project-ai-ticket-cover.png'],label:'AI creation and generation'},
  {year:2024,x:1480,y:200,color:'#91bdcf',tilt:5,images:['year-2024-cover.png','ace-exam/test-dashboard.png','ace-exam/test-create-timed.png'],label:'Ace the Exam'},
  {year:2023,x:1470,y:690,color:'#df8a76',tilt:-4,images:['year-2023-cover.png','year-2023-cover.png'],label:'Service design explorations, coming soon',locked:true},
@@ -27,7 +27,7 @@ const regions=[
 ];
 let mode='years';
 const projects={
- 2026:[{title:'Tongcheng Travel AI Guide',image:'project-tongcheng-ai-cover.png',page:'tongcheng-ai-guide',x:155,y:110}],
+ 2026:[{title:'Tongcheng Travel AI Guide',image:'project-tongcheng-ai-cover.png',page:'tongcheng-ai-guide',x:-100,y:-400},{title:'Dada AI · Knowledge Base',image:'project-dada-ai-cover-clear.webp',page:'dada-ai',x:600,y:-430}],
  2025:[{title:'Linghui AI',image:'project-linghui-ai-cover.png',page:'linghui-ai',x:60,y:1210},{title:'AI Event Keepsake Tickets',image:'project-ai-ticket-cover.png',page:'ai-ticket',x:-390,y:1080},{title:'AI Travel Photography',image:'project-ai-travel-photo-cover.png',page:'ai-travel-photo',x:475,y:1450}],
  2024:[{title:'Ace the Exam',image:'project-ace-exam-cover.png',page:'ace-the-exam',x:1940,y:240}],
  2022:[{title:'Nomo Fintech',image:'project-nomo-cover.png',page:'nomo-fintech',x:-390,y:65},{title:'Play@',image:'project-play-cover.png',page:'play-at',x:-430,y:455},{title:'TBI · The Big Impact',image:'project-tbi-cover.png',page:'tbi',x:-1470,y:650}],
@@ -84,8 +84,8 @@ async function toggleYear(item,trigger,restoring=false){
  const closing=expandedYears.has(item.year),index=(mode==='years'?years:regions).indexOf(item);
  if(!closing){document.dispatchEvent(new CustomEvent('portfolio:projects-opening'));careerCamera=null;}
  const entries=closing?expandedYears.get(item.year):groupProjects(item).map((project,i)=>{
-  const card=document.createElement('a');card.className='project-card item';card.href=`projects/${project.page}.html`;card.style.visibility='hidden';
-  card.style.setProperty('--paper',i%2?'#e4e3dc':'#fcfcf7');card.style.setProperty('--angle',`${i%2?5:-4}deg`);
+  const card=document.createElement('a');card.className='project-card item';if(item.year===2026)card.style.zIndex='11';card.href=`projects/${project.page}.html`;card.style.visibility='hidden';
+  card.style.setProperty('--paper',project.page==='dada-ai'?'#fff':i%2?'#e4e3dc':'#fcfcf7');card.style.setProperty('--angle',`${i%2?5:-4}deg`);
   const img=window.createCoverMedia(project.image);
   const title=document.createElement('span');title.textContent=project.title;card.append(img,title);board.append(card);
   const pin=document.createElement('span');pin.className='pushpin year-pin project-pin';pin.style.backgroundPosition=`${index*25}% 0`;pin.style.opacity=0;pin.setAttribute('aria-hidden','true');board.append(pin);
